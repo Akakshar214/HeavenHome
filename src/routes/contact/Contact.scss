@@ -1,0 +1,56 @@
+@import "../../responsive.scss";
+
+.contact-container {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 500px;
+    margin: 0 auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+
+  .contact-form {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .input-group {
+    margin-bottom: 15px;
+  }
+  
+
+  .input-label {
+    margin-bottom: 5px;
+    font-weight: bold;
+  }
+  
+ 
+  .input-field, .input-textarea {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 100%;
+  }
+  
+  .input-textarea {
+    height: 100px;
+  }
+  
+
+  .submit-button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: teal;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .submit-button:hover {
+    background-color: #0056b3;
+  }
+  
